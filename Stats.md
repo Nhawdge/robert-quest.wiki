@@ -1,8 +1,11 @@
 # Stats
 
-Strength endurance stamina
-Dexterity agility initiative
-Intelligence fortitude wisdom
+|Offense|Defense|Support
+|---|---|---|
+|Strength|endurance|stamina|
+|Dexterity|agility|initiative|
+|Intelligence|fortitude|wisdom|
 
+General
 Constitution
 Speed
