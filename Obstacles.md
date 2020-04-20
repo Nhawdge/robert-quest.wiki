@@ -1,0 +1,2 @@
+# Obstacles
+wall weather mote fire locks door gate ice boulder overgrown roots small hole big hole tight rope chasm ravine weak bridge wild animal fast river slow river stampede curses fallen rocks traps avalanche magic barrier haunted siege miasma guarded door
